@@ -8,7 +8,7 @@ import static org.testng.Assert.assertEquals;
 public class CashbackHackServiceTestWithTestNG {
 
     @Test
-    void shouldReturn1000WhenAmountIs0() {
+    public void shouldReturn1000WhenAmountIs0() {
         CashbackHackService service = new CashbackHackService();
         int actual = service.remain(0);
         int expected = 1000;
@@ -16,7 +16,7 @@ public class CashbackHackServiceTestWithTestNG {
     }
 
     @Test
-    void shouldReturn1WhenAmountIs999() {
+    public void shouldReturn1WhenAmountIs999() {
         CashbackHackService service = new CashbackHackService();
         int actual = service.remain(999);
         int expected = 1;
@@ -24,7 +24,7 @@ public class CashbackHackServiceTestWithTestNG {
     }
 
     @Test
-    void shouldReturn999WhenAmountIs1() {
+    public void shouldReturn999WhenAmountIs1() {
         CashbackHackService service = new CashbackHackService();
         int actual = service.remain(1);
         int expected = 999;
@@ -32,7 +32,7 @@ public class CashbackHackServiceTestWithTestNG {
     }
 
     @Test
-    void shouldReturn1000WhenAmountIsExactlyBoundary() {
+    public void shouldReturn1000WhenAmountIsExactlyBoundary() {
         CashbackHackService service = new CashbackHackService();
         int actual = service.remain(1000);
         int expected = 0;
@@ -40,7 +40,7 @@ public class CashbackHackServiceTestWithTestNG {
     }
 
     @Test
-    void shouldReturn1WhenAmountIs1999() {
+    public void shouldReturn1WhenAmountIs1999() {
         CashbackHackService service = new CashbackHackService();
         int actual = service.remain(1999);
         int expected = 1;
@@ -48,7 +48,7 @@ public class CashbackHackServiceTestWithTestNG {
     }
 
     @Test
-    void shouldReturn500WhenAmountIs1500() {
+    public void shouldReturn500WhenAmountIs1500() {
         CashbackHackService service = new CashbackHackService();
         int actual = service.remain(900);
         int expected = 100;
